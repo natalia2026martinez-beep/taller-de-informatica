@@ -1,0 +1,11 @@
+#declaracion de dos 
+a=(4)
+b=(6)
+suma=(a+b)
+print("la suma de",a,"y",b,"es",suma)
+resta=(a-b)
+print("la resta de",a,"y",b,"es",resta)
+multiplicación=(a*b)
+print("la multiplicación de",a,"y",b,"es",multiplicación)
+divición=(a/b)
+print("la divición de",a,"y",b,"es",divición)
